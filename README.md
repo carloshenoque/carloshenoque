@@ -10,7 +10,6 @@ Tenho interesse no desenvolvimento de software, tecnologias emergentes, automaç
 
 - 🚀 Desenvolvedor Full Stack e Mobile.
 - 📱 Criador do **StudOS**, uma aplicação de apoio à gestão e aprendizagem escolar.
-- 🌐 Criador do **TechDataX**, um projeto dedicado à tecnologia e soluções digitais.
 - 💻 Interessado em desenvolvimento de software, automação e open source.
 - 📚 Em constante aprendizagem e evolução profissional.
 - 🎯 Focado na construção de produtos digitais úteis, acessíveis e eficientes.
