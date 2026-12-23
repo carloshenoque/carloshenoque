@@ -21,6 +21,7 @@ Tenho interesse no desenvolvimento de software, tecnologias emergentes, automaç
 
 - Python
 - PHP
+- kotlin
 - JavaScript
 - HTML5
 - CSS3
