@@ -43,9 +43,6 @@ Tenho interesse no desenvolvimento de software, tecnologias emergentes, automaç
 
 Aplicação educacional desenvolvida para ajudar estudantes a organizar a vida académica, acompanhar o desempenho escolar e melhorar os seus hábitos de aprendizagem.
 
-**TechDataX**
-
-Projeto pessoal ligado ao universo da tecnologia e soluções digitais.
 
 ### 📊 GitHub
 
